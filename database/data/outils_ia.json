@@ -1,0 +1,264 @@
+[
+ {
+  "nom": "Kimi (Moonshot AI)",
+  "accroche": "le poids lourd chinois que tout le monde commence à copier",
+  "description": "Modèle à 1 000 milliards de paramètres (architecture Mixture-of-Experts), avec compréhension d'image native et un système d'agents capable d'enchaîner des tâches complexes seul. Il rivalise directement avec les modèles les plus chers du marché sur le raisonnement, le code et la vision.",
+  "points": [
+   "Accès web et application mobile 100 % gratuits pour un usage général",
+   "API très abordable — environ 4 fois moins chère que les modèles premium équivalents",
+   "Version open source disponible pour un déploiement autonome, pour les plus techniques",
+   "Idéal pour : rédaction longue, analyse de documents, code, raisonnement complexe"
+  ],
+  "domaine": "Texte et ChatGPT",
+  "id": "IA-001"
+ },
+ {
+  "nom": "DeepSeek",
+  "accroche": "la référence open-source ultra-rentable",
+  "description": "Modèle chinois open-source dont les performances dépassent celles de plusieurs modèles payants sur de nombreuses tâches de raisonnement et de rédaction, pour un coût d'exploitation extrêmement bas.",
+  "points": [],
+  "domaine": "Texte et ChatGPT",
+  "id": "IA-002"
+ },
+ {
+  "nom": "Qwen (Alibaba)",
+  "accroche": "la puissance scientifique en open-source",
+  "description": "Gamme de modèles ouverts particulièrement forts sur les tâches techniques et scientifiques, avec des versions spécialisées en édition d'image (voir Chapitre 2).",
+  "points": [],
+  "domaine": "Texte et ChatGPT",
+  "id": "IA-003"
+ },
+ {
+  "nom": "GLM (Zhipu AI)",
+  "accroche": "l'outsider qui explose les benchmarks",
+  "description": "Modèle ouvert chinois qui rivalise désormais d'égal à égal avec les modèles propriétaires les plus réputés sur les tests scientifiques et de raisonnement.",
+  "points": [],
+  "domaine": "Texte et ChatGPT",
+  "id": "IA-004"
+ },
+ {
+  "nom": "Mistral",
+  "accroche": "la souveraineté européenne",
+  "description": "Gamme française (Large, Medium, Small) qui unifie raisonnement, vision et code agentique. Plusieurs versions sont disponibles en open-source sous licence Apache 2.0, avec la possibilité de les faire tourner sur ta propre infrastructure.",
+  "points": [],
+  "domaine": "Texte et ChatGPT",
+  "id": "IA-005"
+ },
+ {
+  "nom": "Recraft V4",
+  "accroche": "le seul qui génère de vrais fichiers vectoriels (SVG)",
+  "description": "C'est aujourd'hui le remplaçant le plus complet des générateurs de logos dédiés : il produit des SVG réellement modifiables (courbes et nœuds éditables, pas une image tracée), avec gestion de kit de marque intégrée.",
+  "points": [],
+  "domaine": "Images",
+  "id": "IA-006"
+ },
+ {
+  "nom": "Ideogram 3",
+  "accroche": "le champion du texte lisible dans l'image",
+  "description": "Sa précision de rendu de texte atteint environ 95 %, contre 30 % pour la plupart des générateurs généralistes. Le choix numéro un pour les affiches, logos typographiques et visuels marketing avec texte intégré.",
+  "points": [],
+  "domaine": "Images",
+  "id": "IA-007"
+ },
+ {
+  "nom": "Nano Banana 2 (Google) & Seedream 4.5/5.0 (ByteDance)",
+  "accroche": "les outsiders qui rivalisent avec Midjourney",
+  "description": "Deux modèles encore peu connus du grand public francophone, mais déjà cités parmi les meilleures alternatives à Midjourney pour leur rapport qualité/prix et leur précision d'édition.",
+  "points": [],
+  "domaine": "Images",
+  "id": "IA-008"
+ },
+ {
+  "nom": "Qwen Image Edit Plus & Z-Image Turbo",
+  "accroche": "édition ultra-précise et génération éclair",
+  "description": "Spécialisés respectivement dans la retouche fine d'image existante et la génération à très grande vitesse — parfaits pour produire rapidement de nombreuses variantes.",
+  "points": [],
+  "domaine": "Images",
+  "id": "IA-009"
+ },
+ {
+  "nom": "Kling (Kuaishou)",
+  "accroche": "leader de la qualité gratuite",
+  "description": "Version la plus récente en 4K natif à 60 images/seconde, avec un palier gratuit très généreux (crédits quotidiens) permettant de générer des clips allant jusqu'à 180 secondes sans payer.",
+  "points": [],
+  "domaine": "Vidéos",
+  "id": "IA-010"
+ },
+ {
+  "nom": "Hailuo (MiniMax)",
+  "accroche": "le plus rapide, sans même créer de compte",
+  "description": "Rendu cinématographique, son natif, et accessible sans inscription pour un usage basique — idéal pour tester rapidement une idée de publicité vidéo.",
+  "points": [],
+  "domaine": "Vidéos",
+  "id": "IA-011"
+ },
+ {
+  "nom": "Seedance (ByteDance)",
+  "accroche": "image ET son générés en une seule passe",
+  "description": "Architecture capable de produire simultanément la vidéo et l'audio synchronisé. Palier rapide très abordable, avec un niveau gratuit filigrané pour tester.",
+  "points": [],
+  "domaine": "Vidéos",
+  "id": "IA-012"
+ },
+ {
+  "nom": "Wan (Alibaba, licence Apache 2.0)",
+  "accroche": "100 % gratuit en auto-hébergement",
+  "description": "Modèle open-source qui peut tourner sur du matériel grand public : aucune limite de crédits, aucun filigrane, droits commerciaux complets pour qui peut l'héberger soi-même.",
+  "points": [],
+  "domaine": "Vidéos",
+  "id": "IA-013"
+ },
+ {
+  "nom": "Vidu",
+  "accroche": "les outsiders à connaître",
+  "description": "très rapide, bon compromis qualité/vitesse",
+  "points": [],
+  "domaine": "Vidéos",
+  "groupe": "Vidu, PixVerse et HunyuanVideo (Tencent)",
+  "id": "IA-014"
+ },
+ {
+  "nom": "PixVerse",
+  "accroche": "les outsiders à connaître",
+  "description": "son intégré nativement, bon rapport qualité-prix",
+  "points": [],
+  "domaine": "Vidéos",
+  "groupe": "Vidu, PixVerse et HunyuanVideo (Tencent)",
+  "id": "IA-015"
+ },
+ {
+  "nom": "HunyuanVideo",
+  "accroche": "les outsiders à connaître",
+  "description": "open-source, gratuit à héberger soi-même, comme Wan",
+  "points": [],
+  "domaine": "Vidéos",
+  "groupe": "Vidu, PixVerse et HunyuanVideo (Tencent)",
+  "id": "IA-016"
+ },
+ {
+  "nom": "Recraft V4",
+  "accroche": "",
+  "description": "pour un logo vectoriel réellement exploitable en impression grand format",
+  "points": [],
+  "domaine": "Images - Logos",
+  "id": "IA-017"
+ },
+ {
+  "nom": "Ideogram 3",
+  "accroche": "",
+  "description": "pour un logo typographique (wordmark) parfaitement lisible",
+  "points": [],
+  "domaine": "Images - Logos",
+  "id": "IA-018"
+ },
+ {
+  "nom": "Logo Diffusion",
+  "accroche": "",
+  "description": "spécialiste de l'exploration créative à partir de texte, croquis ou image",
+  "points": [],
+  "domaine": "Images - Logos",
+  "id": "IA-019"
+ },
+ {
+  "nom": "Kittl",
+  "accroche": "",
+  "description": "pour un export vectoriel propre prêt pour l'impression professionnelle",
+  "points": [],
+  "domaine": "Images - Logos",
+  "id": "IA-020"
+ },
+ {
+  "nom": "Lovable",
+  "accroche": "le plus complet pour les non-développeurs",
+  "description": "Génère une application complète (React + base de données Supabase intégrée, authentification, synchronisation GitHub) à partir d'un simple prompt.",
+  "points": [],
+  "domaine": "Sites et applications",
+  "id": "IA-021"
+ },
+ {
+  "nom": "Bolt.new & v0 (Vercel)",
+  "accroche": "les spécialistes frontend rapides",
+  "description": "Bolt.new génère un frontend complet avec un quota de tokens quotidien gratuit généreux. v0 est plus orienté composants React propres et réutilisables — parfait pour affiner un design.",
+  "points": [],
+  "domaine": "Sites et applications",
+  "id": "IA-022"
+ },
+ {
+  "nom": "Base44",
+  "accroche": "les alternatives montantes",
+  "description": "génération d'applications web modernes en quelques minutes",
+  "points": [],
+  "domaine": "Sites et applications",
+  "groupe": "Base44, Dyad et Replit",
+  "id": "IA-023"
+ },
+ {
+  "nom": "Dyad",
+  "accroche": "les alternatives montantes",
+  "description": "alternative 100 % open-source et gratuite (fournir sa propre clé API)",
+  "points": [],
+  "domaine": "Sites et applications",
+  "groupe": "Base44, Dyad et Replit",
+  "id": "IA-024"
+ },
+ {
+  "nom": "Replit",
+  "accroche": "les alternatives montantes",
+  "description": "IDE complet + agent IA + hébergement, pour passer à l'échelle",
+  "points": [],
+  "domaine": "Sites et applications",
+  "groupe": "Base44, Dyad et Replit",
+  "id": "IA-025"
+ },
+ {
+  "nom": "FlutterFlow & Bubble",
+  "accroche": "pour les applications mobiles et le no-code avancé",
+  "description": "FlutterFlow reste la référence pour des applications mobiles hautes performances ; Bubble offre le contrôle le plus poussé pour des logiques métier complexes, sans écrire de code.",
+  "points": [],
+  "domaine": "Sites et applications",
+  "id": "IA-026"
+ },
+ {
+  "nom": "n8n",
+  "accroche": "la puissance illimitée et gratuite (auto-hébergé)",
+  "description": "Plus de 400 intégrations natives, des nœuds IA natifs (agents, LangChain), et une édition communautaire gratuite en exécutions illimitées si tu acceptes de l'héberger toi-même. Aucun paiement par tâche exécutée.",
+  "points": [],
+  "domaine": "Automatisation",
+  "id": "IA-027"
+ },
+ {
+  "nom": "Activepieces",
+  "accroche": "l'alternative open-source à Zapier",
+  "description": "Interface plus simple que n8n, pensée comme un remplacement direct et gratuit de Zapier pour les workflows linéaires.",
+  "points": [],
+  "domaine": "Automatisation",
+  "id": "IA-028"
+ },
+ {
+  "nom": "Lindy",
+  "accroche": "les spécialistes de l'automatisation pilotée par IA",
+  "description": "automatisation de tâches pilotée entièrement par IA",
+  "points": [],
+  "domaine": "Automatisation",
+  "groupe": "Lindy, Relay.app et Pipedream",
+  "id": "IA-029"
+ },
+ {
+  "nom": "Relay.app",
+  "accroche": "les spécialistes de l'automatisation pilotée par IA",
+  "description": "automatisation collaborative avec étapes de validation humaine",
+  "points": [],
+  "domaine": "Automatisation",
+  "groupe": "Lindy, Relay.app et Pipedream",
+  "id": "IA-030"
+ },
+ {
+  "nom": "Pipedream",
+  "accroche": "les spécialistes de l'automatisation pilotée par IA",
+  "description": "intégration d'API par le code, pour les profils techniques",
+  "points": [],
+  "domaine": "Automatisation",
+  "groupe": "Lindy, Relay.app et Pipedream",
+  "id": "IA-031"
+ }
+]
