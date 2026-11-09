@@ -23,7 +23,7 @@
                     <span class="plan-name">
                         <strong>{{ $plan['label'] }}</strong>
                         @if ($full > $plan['amount'])
-                            <span style="font-size: 13px; color: var(--yellow); font-weight: 700;">{{ number_format($plan['amount'], 0, ',', ' ') }} F au lieu de {{ number_format($full, 0, ',', ' ') }} F</span>
+                            <span style="font-size: 13px; color: var(--gold-ink); font-weight: 700;">{{ number_format($plan['amount'], 0, ',', ' ') }} F au lieu de {{ number_format($full, 0, ',', ' ') }} F</span>
                         @else
                             <span class="small">{{ $plan['days'] }} jours d'accès complet</span>
                         @endif

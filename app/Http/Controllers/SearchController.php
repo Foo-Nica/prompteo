@@ -75,12 +75,12 @@ class SearchController extends Controller
         $sum = fn (array $prefixes): int => (int) $counts->filter(fn ($total, $categorie): bool => collect($prefixes)->contains(fn ($p): bool => str_starts_with($categorie, $p)))->sum();
 
         return [
-            ['label' => 'Images', 'count' => $sum(['Images']), 'color' => '#FFCC00', 'query' => 'image visuel'],
-            ['label' => 'Vidéos', 'count' => $sum(['Vidéos']), 'color' => '#448AFF', 'query' => 'vidéo'],
-            ['label' => 'Texte', 'count' => $sum(['Texte']), 'color' => '#37B679', 'query' => 'texte rédaction'],
-            ['label' => 'Sites et apps', 'count' => $sum(['Sites']), 'color' => '#A779FF', 'query' => 'site web application'],
-            ['label' => 'Marketing', 'count' => $sum(['Marketing']), 'color' => '#FF8A3D', 'query' => 'marketing publicité'],
-            ['label' => 'Business', 'count' => $sum(['Business', 'Automatisation', 'Fondations', 'Maîtrise']), 'color' => '#E8E8EA', 'query' => 'business stratégie'],
+            ['label' => 'Images', 'count' => $sum(['Images']), 'color' => '#0B1F4D', 'query' => 'image visuel'],
+            ['label' => 'Vidéos', 'count' => $sum(['Vidéos']), 'color' => '#4B1F6F', 'query' => 'vidéo'],
+            ['label' => 'Texte', 'count' => $sum(['Texte']), 'color' => '#1E6F5C', 'query' => 'texte rédaction'],
+            ['label' => 'Sites et apps', 'count' => $sum(['Sites']), 'color' => '#2563A6', 'query' => 'site web application'],
+            ['label' => 'Marketing', 'count' => $sum(['Marketing']), 'color' => '#C9A227', 'query' => 'marketing publicité'],
+            ['label' => 'Business', 'count' => $sum(['Business', 'Automatisation', 'Fondations', 'Maîtrise']), 'color' => '#8A6D1A', 'query' => 'business stratégie'],
         ];
     }
 }

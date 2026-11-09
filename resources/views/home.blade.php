@@ -50,7 +50,7 @@
         </div>
         <div class="grid-2">
             <a class="tile is-dark" href="{{ route('library.shortcuts') }}"><span class="mono">/commandes</span><span>{{ \App\Models\Shortcut::count() }} codes secrets</span></a>
-            <a class="tile is-dark" href="{{ route('library.tools') }}"><strong style="color: var(--yellow);">IA secrètes</strong><span>{{ \App\Models\AiTool::count() }} outils puissants</span></a>
+            <a class="tile is-dark" href="{{ route('library.tools') }}"><strong style="color: var(--violet);">IA secrètes</strong><span>{{ \App\Models\AiTool::count() }} outils puissants</span></a>
         </div>
     </section>
 @endsection

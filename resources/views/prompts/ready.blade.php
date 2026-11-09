@@ -21,7 +21,7 @@
 
     <section class="stack-sm" aria-labelledby="ia">
         <h2 class="label-caps" id="ia">IA conseillée</h2>
-        <div class="tile" style="--tile: var(--blue); cursor: default;">
+        <div class="tile" style="--tile: var(--violet); cursor: default;">
             <strong style="font-size: 18px;">{{ $tool['nom'] }}</strong>
             <span style="font-size: 14px; color: var(--soft);">{{ $tool['why'] }}</span>
             @if ($prompt->outils)

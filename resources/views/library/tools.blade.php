@@ -13,7 +13,7 @@
             @foreach ($tools as $tool)
                 <div class="tile" style="cursor: default;">
                     <strong>{{ $tool->nom }}</strong>
-                    @if ($tool->accroche)<span style="color: var(--yellow);">{{ \Illuminate\Support\Str::ucfirst($tool->accroche) }}</span>@endif
+                    @if ($tool->accroche)<span style="color: var(--violet); font-weight: 600;">{{ \Illuminate\Support\Str::ucfirst($tool->accroche) }}</span>@endif
                     @if ($tool->description)<span style="color: var(--soft); font-size: 14px;">{{ $tool->description }}</span>@endif
                     @foreach ($tool->points as $point)
                         <span>· {{ $point }}</span>
